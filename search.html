@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Праздник в каждый дом - Поиск локаций</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="search">
+    <!-- Шапка идентична остальным страницам для единообразной навигации -->
+    <header class="header">
+        <div class="container header__inner">
+            <div class="header__brand-wrap">
+                <img class="header__logo" src="IMG/fejerverk_.svg" alt="Логотип Праздник в каждый дом" width="56"
+                    height="56">
+                <div>
+                    <p class="header__brand">Праздник в каждый дом</p>
+                </div>
+            </div>
+            <nav class="header__nav" aria-label="Навигация">
+                <a class="header__link" href="index.html">Главная</a>
+                <a class="header__link header__link--active" href="search.html">Поиск</a>
+                <a class="header__link" href="seat.html">Выбор зоны</a>
+                <a class="header__link" href="booking.html">Бронирование</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Результаты поиска формируются из параметров, сохраненных на главной -->
+        <section class="section js-reveal">
+            <div class="container">
+                <h1 class="section__title">Результаты поиска локаций</h1>
+                <!-- Здесь выводятся выбранные регион, дата и число участников -->
+                <article class="summary" id="search-summary">
+                    <p><strong>Регион:</strong> <span id="summary-region">Любой</span></p>
+                    <p><strong>Дата мероприятия:</strong> <span id="summary-date">не выбрана</span></p>
+                    <p><strong>Количество участников:</strong> <span id="summary-people">10</span></p>
+                </article>
+                <!-- Карточки подходящих локаций с переходом к выбору зоны -->
+                <div class="grid grid--3" id="search-results">
+                    <article class="card" data-result-card="0">
+                        <img class="card__image" src="IMG/azas.webp" alt="Локация">
+                        <h3 class="card__title">Туристический центр «Азас»</h3>
+                        <p class="card__text">Республика Тыва</p>
+                        <p class="card__text">с. Тоора-Хем, ул. Ленина 5</p>
+                        <p class="card__price">Свободных зон: 4</p>
+                        <button class="button button--primary" type="button" data-loc-button="0">Выбрать</button>
+                    </article>
+                    <article class="card" data-result-card="1">
+                        <img class="card__image" src="IMG/krasilovo-ozero.jpg" alt="Локация">
+                        <h3 class="card__title">Туристическая база «Озеро Красилово»</h3>
+                        <p class="card__text">Алтайский край</p>
+                        <p class="card__text">Косихинский район, с. Озеро-Красилово, ул. Пушкина д. 1</p>
+                        <p class="card__price">Свободных зон: 16</p>
+                        <button class="button button--primary" type="button" data-loc-button="1">Выбрать</button>
+                    </article>
+                    <article class="card" data-result-card="2">
+                        <img class="card__image" src="IMG/hotel_chaika.jpg" alt="Локация">
+                        <h3 class="card__title">Парк-отель «Чайка»</h3>
+                        <p class="card__text">Красноярский край</p>
+                        <p class="card__text">Ачинский район, с. Ключи, Пионерская долина, 5</p>
+                        <p class="card__price">Свободных зон: 3</p>
+                        <button class="button button--primary" type="button" data-loc-button="2">Выбрать</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div>
+                <h3 class="footer__title">Праздник в каждый дом</h3>
+                <p class="footer__text">Подарим волшебство для Ваших детей!</p>
+            </div>
+            <div>
+                <h3 class="footer__title">Контакты</h3>
+                <p class="footer__text">8 (800) 222-35-35</p>
+                <p class="footer__text">prazdnikvdom@mail.ru</p>
+            </div>
+            <nav class="footer__nav" aria-label="Навигация в подвале">
+                <h3 class="footer__title">Навигация по сайту</h3>
+                <a class="footer__link" href="index.html">Главная</a>
+                <a class="footer__link" href="search.html">Поиск</a>
+                <a class="footer__link" href="seat.html">Выбор зоны</a>
+                <a class="footer__link" href="booking.html">Бронирование</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

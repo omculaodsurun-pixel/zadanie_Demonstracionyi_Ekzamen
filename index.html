@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Праздник в каждый дом - Главная</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="home">
+    <!-- Глобальная шапка с навигацией по всем страницам -->
+    <header class="header">
+        <div class="container header__inner">
+            <div class="header__brand-wrap">
+                <img class="header__logo" src="IMG/fejerverk_.svg" alt="Логотип Праздник в каждый дом" width="56"
+                    height="56">
+                <div>
+                    <h1 class="header__brand">Праздник в каждый дом</h1>
+                </div>
+            </div>
+            <nav class="header__nav" aria-label="Навигация">
+                <a class="header__link header__link--active" href="index.html">Главная</a>
+                <a class="header__link" href="search.html">Поиск</a>
+                <a class="header__link" href="seat.html">Выбор зоны</a>
+                <a class="header__link" href="booking.html">Бронирование</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Главный первый экран с ключевым предложением и CTA -->
+        <section class="hero">
+            <div class="container hero__content js-reveal">
+                <p class="hero__name">Праздник в каждый дом</p>
+                <h2 class="hero__title">Организуем детский праздник без стресса и лишних хлопот</h2>
+                <p class="hero__text">Выберите площадку, пакет и шоу-программу за несколько шагов. Все прозрачно,
+                    понятно и удобно для родителей.</p>
+                <div class="hero__actions">
+                    <a class="button button--primary" href="#search">Начать поиск</a>
+                    <a class="button button--light" href="booking.html">Оформить заявку</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Краткая информация о компании и подходе -->
+        <section class="section js-reveal">
+            <div class="container about">
+                <article>
+                    <h2 class="section__title">О компании</h2>
+                    <p class="section__lead">Мы работаем с семейной аудиторией и создаем праздники, в которых удобно и
+                        детям, и взрослым. Помогаем выбрать регион, локацию и формат по вашему бюджету.</p>
+                </article>
+                <p class="about__note">Каждый проект собираем как личный сценарий праздника.</p>
+            </div>
+        </section>
+
+        <!-- Пошаговый сценарий бронирования -->
+        <section class="section section--soft js-reveal">
+            <div class="container">
+                <h2 class="section__title">Алгоритм бронирования</h2>
+                <div class="steps" id="steps-list"></div>
+            </div>
+        </section>
+
+        <!-- Форма поиска: сохраняет параметры в localStorage и ведет на search.html -->
+        <section class="section js-reveal" id="search">
+            <div class="container">
+                <h2 class="section__title">Форма поиска</h2>
+                <form class="search-form" id="search-form">
+                    <label class="field">
+                        <span class="field__label">Регион</span>
+                        <select class="field__control" name="region" id="search-region">
+                            <option value="">Любой</option>
+                            <option value="Алтайский край">Алтайский край</option>
+                            <option value="Красноярский край">Красноярский край</option>
+                            <option value="Республика Тыва">Республика Тыва</option>
+                        </select>
+                    </label>
+                    <label class="field">
+                        <span class="field__label">Дата</span>
+                        <input class="field__control" type="date" name="date" id="search-date" required>
+                    </label>
+                    <label class="field">
+                        <span class="field__label">Количество участников</span>
+                        <input class="field__control" type="number" name="people" id="search-people" min="1" max="50"
+                            value="10" required>
+                    </label>
+                    <button class="button button--primary" type="submit">Найти локации</button>
+                </form>
+                <p class="field__error" id="search-error"></p>
+            </div>
+        </section>
+
+        <!-- Обзор доступных локаций -->
+        <section class="section section--soft js-reveal">
+            <div class="container">
+                <h2 class="section__title">Наши локации</h2>
+                <div class="grid grid--3" id="home-locations">
+                    <article class="card">
+                        <img class="card__image" src="IMG/krasilovo-ozero.jpg" alt="Озеро и зона отдыха">
+                        <h3 class="card__title">Туристическая база «Озеро Красилово»</h3>
+                        <p class="card__text">Алтайский край</p>
+                        <p class="card__text">Косихинский район, с. Озеро-Красилово, ул. Пушкина д. 1</p>
+                    </article>
+                    <article class="card">
+                        <img class="card__image" src="IMG/hotel_chaika.jpg" alt="Семейный праздник на площадке">
+                        <h3 class="card__title">Парк-отель «Чайка»</h3>
+                        <p class="card__text">Красноярский край</p>
+                        <p class="card__text">Ачинский район, с. Ключи, Пионерская долина, 5</p>
+                    </article>
+                    <article class="card">
+                        <img class="card__image" src="IMG/azas.webp" alt="Летняя площадка для детей">
+                        <h3 class="card__title">Туристический центр «Азас»</h3>
+                        <p class="card__text">Республика Тыва</p>
+                        <p class="card__text">с. Тоора-Хем, ул. Ленина 5</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Акционные предложения с раскрытием деталей -->
+        <section class="section js-reveal">
+            <div class="container">
+                <h2 class="section__title">Акции</h2>
+                <div class="grid grid--4" id="promo-list">
+                    <article class="card">
+                        <img class="card__image" src="IMG/9.jpg" alt="Акция Карапуз">
+                        <h3 class="card__title">Карапуз</h3>
+                        <p class="card__price">2700 руб.</p>
+                        <button class="button button--light js-promo-more" type="button">Подробнее</button>
+                        <p class="card__more">Мини-формат для самых маленьких с мягкими играми и ведущим.</p>
+                    </article>
+                    <article class="card">
+                        <img class="card__image" src="IMG/10.jpg" alt="Акция Игровой праздник">
+                        <h3 class="card__title">Игровой праздник</h3>
+                        <p class="card__price">3200 руб.</p>
+                        <button class="button button--light js-promo-more" type="button">Подробнее</button>
+                        <p class="card__more">Командные активности и тематические конкурсы.</p>
+                    </article>
+                    <article class="card">
+                        <img class="card__image" src="IMG/22.jpg" alt="Акция Фонтан счастья">
+                        <h3 class="card__title">Фонтан счастья</h3>
+                        <p class="card__price">3900 руб.</p>
+                        <button class="button button--light js-promo-more" type="button">Подробнее</button>
+                        <p class="card__more">Праздничный сценарий с интерактивами и музыкальным блоком.</p>
+                    </article>
+                    <article class="card">
+                        <img class="card__image" src="IMG/33.jpg" alt="Акция Озорник">
+                        <h3 class="card__title">Озорник</h3>
+                        <p class="card__price">4900 руб.</p>
+                        <button class="button button--light js-promo-more" type="button">Подробнее</button>
+                        <p class="card__more">Активная программа с реквизитом и ярким финалом.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- Готовые пакеты услуг -->
+        <section class="section section--soft js-reveal">
+            <div class="container">
+                <h2 class="section__title">Готовые пакеты услуг</h2>
+                <div class="grid grid--3" id="package-list">
+                    <article class="card">
+                        <img class="card__image" src="IMG/24.jpg" alt="Пакет Удачный">
+                        <h3 class="card__title">УДАЧНЫЙ</h3>
+                        <p class="card__price">6800 руб.</p>
+                    </article>
+                    <article class="card card--hit">
+                        <img class="card__image" src="IMG/2.jpg" alt="Пакет Оптимальный">
+                        <h3 class="card__title">ОПТИМАЛЬНЫЙ</h3>
+                        <p class="card__price">7300 руб.</p>
+                    </article>
+                    <article class="card">
+                        <img class="card__image" src="IMG/1.jpeg" alt="Пакет Веселье малышам">
+                        <h3 class="card__title">ВЕСЕЛЬЕ МАЛЫШАМ</h3>
+                        <p class="card__price">15000 руб.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Каталог шоу-программ -->
+        <section class="section js-reveal">
+            <div class="container">
+                <h2 class="section__title">Шоу-программы</h2>
+                <div class="grid grid--3" id="show-list">
+                    <article class="card"><img class="card__image" src="IMG/pes_show.jpg" alt="Песочное шоу">
+                        <h3 class="card__title">Песочное шоу</h3>
+                        <p class="card__price">9000 руб.</p>
+                    </article>
+                    <article class="card"><img class="card__image" src="IMG/tesla.jpg" alt="Тесла-шоу">
+                        <h3 class="card__title">Тесла-шоу</h3>
+                        <p class="card__price">8500 руб.</p>
+                    </article>
+                    <article class="card"><img class="card__image" src="IMG/show_dog.jpg" alt="Шоу собак">
+                        <h3 class="card__title">Шоу собак</h3>
+                        <p class="card__price">7500 руб.</p>
+                    </article>
+                    <article class="card"><img class="card__image" src="IMG/porolon.jpg" alt="Поролоновое шоу">
+                        <h3 class="card__title">Поролоновое шоу</h3>
+                        <p class="card__price">7000 руб.</p>
+                    </article>
+                    <article class="card"><img class="card__image" src="IMG/26.jpg" alt="Бумажное шоу">
+                        <h3 class="card__title">Бумажное шоу</h3>
+                        <p class="card__price">5400 руб.</p>
+                    </article>
+                    <article class="card"><img class="card__image" src="IMG/nauch.jpg" alt="Научное шоу">
+                        <h3 class="card__title">Научное шоу</h3>
+                        <p class="card__price">4900 руб.</p>
+                    </article>
+                    <article class="card"><img class="card__image" src="IMG/7.jpg" alt="Шоу мыльных пузырей">
+                        <h3 class="card__title">Шоу мыльных пузырей</h3>
+                        <p class="card__price">4500 руб.</p>
+                    </article>
+                    <article class="card"><img class="card__image" src="IMG/11.jpeg" alt="Аквагрим">
+                        <h3 class="card__title">Аквагрим</h3>
+                        <p class="card__price">3200 руб.</p>
+                    </article>
+                    <article class="card"><img class="card__image" src="IMG/twist.jpg" alt="Твистинг">
+                        <h3 class="card__title">Твистинг</h3>
+                        <p class="card__price">3000 руб.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Отзывы с автоматическим слайдером -->
+        <section class="section section--soft js-reveal">
+            <div class="container">
+                <h2 class="section__title">Отзывы</h2>
+                <div class="reviews">
+                    <div class="reviews__track" id="reviews-track">
+                        <article class="review">
+                            <div class="review__head">
+                                <img class="review__avatar" src="IMG/28.png" alt="Аватар">
+                                <p class="review__author">Александра 23 августа, 2021 год</p>
+                            </div>
+                            <p class="review__text">Долго выбирала между программами трансформеров между разными
+                                агентствами. У вау праздник оказалась самая высокая цена, которая сначала отпугнула, но
+                                потом пообщавшись с менеджером мне рассказали отличия программ.
+                                Скажу честно до последнего переживала, понравится ли ребенку, но результат превзошел
+                                ожидания.
+                            </p>
+                        </article>
+                        <article class="review">
+                            <div class="review__head">
+                                <img class="review__avatar" src="IMG/28.png" alt="Аватар">
+                                <p class="review__author">Елена 23 декабря, 2020 год</p>
+                            </div>
+                            <p class="review__text">Хочу выразить благодарность Вау праздник. Ребята молодцы, все
+                                организовано от и до. Всегда на связи, ни одно сообщение не осталось без внимания.
+                                Аниматоры зажигалки! Спасибо вам большое!
+                                Достоинства:
+                                1. Все как обещали
+                                2. всегда на связи.
+                                Недостатки:
+                                1. Цена немного выше чем у конккурентов
+                            </p>
+                        </article>
+                        <article class="review">
+                            <div class="review__head">
+                                <img class="review__avatar" src="IMG/28.png" alt="Аватар">
+                                <p class="review__author">Диана Таргарян 11 июля, 2019 год</p>
+                            </div>
+                            <p class="review__text">Добрый день, Яркий праздник! От имени всех родителей и выпускников
+                                детского сада хочу поблагодарить за хорошую организацию нашего праздника. Работа
+                                коллектива четкая и слаженная! Банкетный зал порадовал вкусным меню и интерьером. Всем
+                                очень понравилось, было весело. Программа получилась настолько увлекательной, что за
+                                столом посидеть было некогда.</p>
+                        </article>
+                        <article class="review">
+                            <div class="review__head">
+                                <img class="review__avatar" src="IMG/28.png" alt="Аватар">
+                                <p class="review__author">Аноним</p>
+                            </div>
+                            <p class="review__text">Хорошо! Правда очень хороший праздник, организация праздника
+                                удалась, цены и ассортимент очень радуют!</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Подписка с базовой валидацией email -->
+        <section class="section js-reveal">
+            <div class="container">
+                <h2 class="section__title">Подписка</h2>
+                <form class="subscribe" id="subscribe-form">
+                    <label class="field">
+                        <span class="field__label">Email</span>
+                        <input class="field__control" id="subscribe-email" type="email" placeholder="name@example.com"
+                            required>
+                    </label>
+                    <button class="button button--primary" type="submit">Подписаться</button>
+                </form>
+                <p class="field__error" id="subscribe-error"></p>
+                <p class="field__success" id="subscribe-success"></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Единый подвал сайта -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div>
+                <h3 class="footer__title">Праздник в каждый дом</h3>
+                <p class="footer__text">Подарим волшебство для Ваших детей!</p>
+            </div>
+            <div>
+                <h3 class="footer__title">Контакты</h3>
+                <p class="footer__text">8 (800) 222-35-35</p>
+                <p class="footer__text">prazdnikvdom@mail.ru</p>
+            </div>
+            <nav class="footer__nav" aria-label="Навигация в подвале">
+                <h3 class="footer__title">Навигация по сайту</h3>
+                <a class="footer__link" href="index.html">Главная</a>
+                <a class="footer__link" href="search.html">Поиск</a>
+                <a class="footer__link" href="seat.html">Выбор зоны</a>
+                <a class="footer__link" href="booking.html">Бронирование</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
